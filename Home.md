@@ -11,9 +11,8 @@ TANA is a Fortran 90 library which generates analytical KEO for polyspherical co
 
 ## Kinetic Energy Operator with curvilinear coordinates
 
-The molecular system has $\textcolor{blue}{nat}$ atoms.
-$ Q_dyn $
-$ \mathbf{Q}_{dyn}=[Q_{dyn}^1,Q_{dyn}^2,...,Q_{dyn}^{n+m}] $ are the curvilinear coordinates associated with the internal deformation.
-n are the number of active coordinates. n can be smaller than 3Nat-6 when reduced dimensionality is used, i.e. the quantum dynamics is performed only with n coordinates.
-m are the inactive coordinates (n+m=3Nat-6). In full dimensionality m=0.
+The molecular system has $Nat$ atoms.
+$Q_{dyn}=[Q_{dyn}^1,Q_{dyn}^2,...,Q_{dyn}^{n+m}]$ are the curvilinear coordinates associated with the internal deformation.
+$n$ are the number of active coordinates and it can be smaller than $3Nat-6$ when reduced dimensionality is used, i.e. the quantum dynamics is performed only with $n$ coordinates.
+$m$ are the inactive coordinates ($n+m=3Nat-6$). In full dimensionality $m=0$.
 There are several equivalent expressions for the KEO:
