@@ -10,13 +10,18 @@ The exactness is guaranteed by the automatic differentiation procedures used for
 
 TANA is a Fortran 90 library which generates analytical KEO for polyspherical coordinates (with ou without sub-systems). With TNUM, It shares the same input file.
 
-## Kinetic Energy Operator with curvilinear coordinates
+=== Kinetic Energy Operator with curvilinear coordinates ===
 
 The molecular system has $N_{at}$ atoms.
 
 $\mathbf{Q}_{dyn}=[Q_{dyn}^1,Q_{dyn}^2,...,Q_{dyn}^{n+m}]$ are the curvilinear coordinates associated with the internal deformation.
-$n$ are the number of active coordinates and it can be smaller than $3Nat-6$ when reduced dimensionality is used, i.e. the quantum dynamics is performed only with $n$ coordinates. $m$ are the number of inactive coordinates ($n+m=3Nat-6$). In full dimensionality $m=0$. These $n$ active coordinates, $\mathbf{Q}_{act}=[Q_{act}^1,Q_{act}^2,...,Q_{act}^{n}]$, will be call just $\mathbf{Q}$ in the following.
+$n$ are the number of active coordinates and it can be smaller than $3Nat-6$ when reduced dimensionality is used, i.e. the quantum dynamics is performed only with $n$ coordinates. $m$ are the number of inactive coordinates ($n+m=3N_{at}-6$). In full dimensionality $m=0$. These $n$ active coordinates, $\mathbf{Q}_{act}=[Q_{act}^1,Q_{act}^2,...,Q_{act}^{n}]$, will be call just $\mathbf{Q}$ in the following.
 
-There are several equivalent expressions for the KEO:
+There are several equivalent expressions for the deformation part of KEO:
 
-$\hat{\mathbf{T}} = \frac{-\hbar^2}{2} \sum_{i,j} \frac{1}{\rho(\mathbf{Q})} \frac{\partial}{\partial Q_i} \rho(\mathbf{Q})G^{i,j}(\mathbf{Q}) \frac{\partial}{\partial Q_j} + V_{ep}(\mathbf{Q})$
+$\hat{\mathbf{T}}_{def} = \frac{-\hbar^2}{2} \sum_{i,j} \frac{1}{\rho(\mathbf{Q})} \frac{\partial}{\partial Q_i} \rho(\mathbf{Q})G^{i,j}(\mathbf{Q}) \frac{\partial}{\partial Q_j} + V_{ep}(\mathbf{Q})$
+
+$\hat{\mathbf{T}} = \sum_{i,j} f_2^{i,j}(\mathbf{Q}) \frac{\partial^2}{\partial Q_i \partial Q_j} + \sum{^n_i} f_1^{i}(\mathbf{Q}) \frac{\partial}{\partial Q_i} +V_{ep}(\mathbf{Q})$
+
+For both expressions, the volume element is:
+$\tau_{def} = \rho(\mathbf{Q}) dQ_1 \cdot dQ_2 \cdots dQ_n$
