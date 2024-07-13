@@ -23,16 +23,4 @@ a2 1.83
 
 </pre>
 
-{| class="wikitable" style="text-align: center; color: green;"
-|Orange
-|Pomme
-|12,333.00
-|-
-|Pain
-|Tarte
-|500.00
-|-
-|Beurre
-|Crème glacée
-|1.00
-|}
+The execution 
