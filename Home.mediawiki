@@ -19,9 +19,23 @@ $n$ are the number of active coordinates and it can be smaller than $3Nat-6$ whe
 
 There are several equivalent expressions for the deformation part of KEO:
 
-$\hat{\mathbf{T}}_{def} = \frac{-\hbar^2}{2} \sum_{i,j} \frac{1}{\rho(\mathbf{Q})} \frac{\partial}{\partial Q_i} \rho(\mathbf{Q})G^{i,j}(\mathbf{Q}) \frac{\partial}{\partial Q_j} + V_{ep}(\mathbf{Q})$
+$\hat{\mathbf{T}}_{def} = \frac{-\hbar^2}{2} \sum{_{i,j}^{n,n}} \frac{1}{\rho(\mathbf{Q})} \frac{\partial}{\partial Q_i} \rho(\mathbf{Q})G^{i,j}(\mathbf{Q}) \frac{\partial}{\partial Q_j} + V_{ep}(\mathbf{Q})$
 
-$\hat{\mathbf{T}} = \sum_{i,j} f_2^{i,j}(\mathbf{Q}) \frac{\partial^2}{\partial Q_i \partial Q_j} + \sum{^n_i} f_1^{i}(\mathbf{Q}) \frac{\partial}{\partial Q_i} +V_{ep}(\mathbf{Q})$
+$\hat{\mathbf{T}}_{def} = \sum{_{i \geq j}^{n,n}} f_2^{i,j}(\mathbf{Q}) \frac{\partial^2}{\partial Q_i \partial Q_j} + \sum{^n_i} f_1^{i}(\mathbf{Q}) \frac{\partial}{\partial Q_i} +V_{ep}(\mathbf{Q})$
 
-For both expressions, the volume element is:
+The presence of the extra-potential term, $V_{ep}(\mathbf{Q})$, is due to the use of a non-Euclidean volume element. For both expressions, the volume element (non-Euclidean) is:
+
 $\tau_{def} = \rho(\mathbf{Q}) dQ_1 \cdot dQ_2 \cdots dQ_n$
+
+With this volume element, the scalar product is defined as follows:
+
+$\int \psi^{*}(\mathbf{Q}) \phi(\mathbf{Q}) \tau_{def}$
+and a wave function, \psi(\mathbf{Q}), is normalized as follows: $\int \psi^{*}(\mathbf{Q}) \psi(\mathbf{Q}) \tau_{def}=1$
+
+
+For more details, see:
+* Lauvergnat, D., & Nauts, A. (2002). Exact numerical computation of a kinetic energy operator in curvilinear coordinates. Journal of Chemical Physics, 116(19), 8560. https://doi.org/10.1063/1.1469019
+* Marsili, E., Agostini, F., Nauts, A., & Lauvergnat, D. (2022). Quantum dynamics with curvilinear coordinates: models and kinetic energy operator. Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences, 380(2223). https://doi.org/10.1098/rsta.2020.0388
+* Ndong, M., Joubert-Doriol, L., Meyer, H.-D., Nauts, A., Gatti, F., & Lauvergnat, D. (2012). Automatic computer procedure for generating exact and analytical kinetic energy operators based on the polyspherical approach. The Journal of Chemical Physics, 136(3), 034107. https://doi.org/10.1063/1.3675163
+* Ndong, M., Nauts, A., Joubert-Doriol, L., Meyer, H., Gatti, F., & Lauvergnat, D. (2013). Automatic computer procedure for generating exact and analytical kinetic energy operators based on the polyspherical approach: General formulation and removal of singularities. The Journal of Chemical Physics, 139(20), 204107. https://doi.org/10.1063/1.4828729
+
