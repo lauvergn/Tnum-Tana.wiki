@@ -39,7 +39,7 @@ For a given numerical value of the set of coodinates, $\mathbf{Q}$, TNUM just co
 * The values of the metric tensor components, $f_2^{i,j}(\mathbf{Q})$,  $f_1^{i}(\mathbf{Q})$ and $V_{ep}(\mathbf{Q})$
 * The values of the Body-Fixed Cartesian coordinates, $x(\mathbf{Q})$ (or the reverse).
 
-$\color{red}{\textsf{However, TNUM does not compute the KEO action on a quantum state.}}$
+  $\color{red}{\textsf{However, TNUM does not compute the KEO action on a quantum state.}}$
 
 
 === References ===
