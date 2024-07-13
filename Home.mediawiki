@@ -31,7 +31,7 @@ With this volume element, the scalar product is defined as follows:
 
 $\int \psi^{*}(\mathbf{Q}) \phi(\mathbf{Q}) \tau_{def}$
 
-and a wave function, \psi(\mathbf{Q}), is normalized as follows: 
+and a wave function, $\psi(\mathbf{Q})$, is normalized as follows: 
 
 $\int \psi^{*}(\mathbf{Q}) \psi(\mathbf{Q}) \tau_{def}=1$
 
