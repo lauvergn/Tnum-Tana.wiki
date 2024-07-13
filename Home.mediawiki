@@ -1,7 +1,7 @@
 == Manual of TNUM and TANA ==
 
 === Introduction ===
-TNUM is a Fortran 90 library which enables to calculate numerically and exactly kinetic energy operator (KEO), $\hat{\mathbf{T}}$, or the metric tensor (covariant, $\mathbf{g}$, or contravariant, $\mathbf{G}$, components) using several kinds of curvilinear coordinates for a molecular system of any size, without build in limitation.
+TNUM is a Fortran 90 library which enables to calculate numerically and exactly kinetic energy operator (KEO), $\hat{\mathbf{T}}$, or the metric tensor (covariant, $\mathbf{g}$, or contravariant, $\mathbf{G}$, components) using several kinds of curvilinear coordinates for a molecular system of any size, without build in limitation. Furthermore, it provides subroutines to transform values of curvilinear coordinates to Cartesian ones. The reverse is also possible for most of the situations.
 
 It can deal with reduced dimensionality KEO (rigid or flexible constraints or other approximations).
 With respect to similar approaches or codes, it is highly flexible in terms coordinates. One can add several coordinates transformations (no limitation) between the coordinates used for the dynamics ($\mathbf{Q}_{dyn}$ or $\mathbf{Q}_{act}$) and the Cartesian coordinates (body-fixed).
