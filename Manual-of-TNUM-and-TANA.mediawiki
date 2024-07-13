@@ -51,13 +51,13 @@ For instance, the main executables can be built:
 ```bash
 # Main Tnum/Tana executable:
 make Tnum
-# Example of Fortran driver:
+# Example of Fortran drivers:
 make Tnum_FDriver
-# Example of c driver:
+# Example of c drivers:
 make Tnum_cDriver
-# Special main Tnum/Tana executable for MCTDH:
+# Special Tnum/Tana executable for MCTDH:
 make Tnum_MCTDH
-# Special main Tnum/Tana executable for MidasCpp:
+# Special Tnum/Tana executable for MidasCpp:
 make Tnum_MidasCpp
 ```
 
