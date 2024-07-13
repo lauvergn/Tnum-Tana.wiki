@@ -89,7 +89,8 @@ Remarks :
 
 If needed, the .mod files are in the '''obj/obj_XXX_oppY_ompZ_lapackW_intV''' directory.
 
-With this example:
+
+With the following example:
 ```bash
 make FC=ifort OMP=1 OPT=1 LAPACK=1 INT=4
 ```
