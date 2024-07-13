@@ -19,4 +19,4 @@ $n$ are the number of active coordinates and it can be smaller than $3Nat-6$ whe
 
 There are several equivalent expressions for the KEO:
 
-$\hat{\mathbf{T}} = \frac{-\hbar^2}{2} \sum_{i,j} \frac{1}{\rho(\mathbf{Q})} \frac{d.}{d Q_i} \rho(\mathbf{Q})G^{i,j}(\mathbf{Q}) \frac{d.}{d Q_j} + V_{ep}(\mathbf{Q})$
+$\hat{\mathbf{T}} = \frac{-\hbar^2}{2} \sum_{i,j} \frac{1}{\rho(\mathbf{Q})} \frac{\partial}{\partial Q_i} \rho(\mathbf{Q})G^{i,j}(\mathbf{Q}) \frac{\partial}{\partial Q_j} + V_{ep}(\mathbf{Q})$
