@@ -42,6 +42,58 @@ For a given numerical value of the set of coordinates, $\mathbf{Q}$, TNUM only c
 
 '''However, TNUM does not compute the KEO action on a quantum state.'''
 
+== Installation ==
+
+The installation is simple with a makefile. However, we do not have an fully automatic procedure (like configure ...). The program uses some Fortran 2003 features. Therefore, the compilers gfortran or ifort need to be recent.
+
+For instance, the main executables can be built:
+
+```bash
+# Main Tnum/Tana executable:
+make Tnum
+# Example of Fortran driver:
+make Tnum_FDriver
+# Example of c driver:
+make Tnum_cDriver
+# Special main Tnum/Tana executable for MCTDH:
+make Tnum_MCTDH
+# Special main Tnum/Tana executable for MidasCpp:
+make Tnum_MidasCpp
+```
+
+To build the TnumTana library:
+
+```bash
+make lib
+```
+
+Furthermore, one can add options:
+
+```bash
+make FC=ifort OMP=0 OPT=0 LAPACK=0 INT=4
+  # FC=ifort to change the compiller to ifort
+  # OMP=0/1 to turn off/on the OpenMP fortran flag.
+  # OPT=0/1 to turn off/on the fortran optimization.
+  # LAPACK=0/1 to turn off/on the lapack use
+  # INT=4/8 to change the default integer
+```
+
+The library, '''libTnum-Tana_dnSVM_XXX_oppY_ompZ_lapackW_intV.a''' is created in the main directory.
+Remarks : 
+
+* XXX is the compiller (gfortran, ifort ...)
+* Y is 0 or 1 (opt0 / opt1: compiler optimization)
+* Z is 0 or 1 (omp0 / omp1: whitout/with OpenMP)
+* W is 0 or 1 (lapack0 / lapack1: whitout/with lapack)
+* V is 4 or 8 (int4 / int8)
+
+If needed, the .mod files are in the '''obj/obj_XXX_oppY_ompZ_lapackW_intV''' directory.
+
+With this example:
+```bash
+make FC=ifort OMP=1 OPT=1 LAPACK=1 INT=4
+```
+The library name is: '''libTnum-Tana_dnSVM_ifort_opp1_omp1_lapack1_int4.a''' and the .mod files are in the '''obj/obj_ifort_opp1_omp1_lapack1_int4''' directory.
 
 == References ==
 For TNUM, see:
