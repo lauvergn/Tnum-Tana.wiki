@@ -94,7 +94,7 @@ With the following example:
 ```bash
 make FC=ifort OMP=1 OPT=1 LAPACK=1 INT=4
 ```
-The library name is: '''libTnum-Tana_dnSVM_ifort_opp1_omp1_lapack1_int4.a''' and the .mod files are in the '''obj/obj_ifort_opp1_omp1_lapack1_int4''' directory.
+Two libraries are generated:(i) The first one ('''libTnumTana_ifort_opp1_omp1_lapack1_int4.a''') contains only Tnum-Tana subroutines. Therefore, other libraries are needed. (ii) The second one ('''libTnumTanaFull_ifort_opp1_omp1_lapack1_int4.a''') contains everything.
 
 == References ==
 For TNUM, see:
