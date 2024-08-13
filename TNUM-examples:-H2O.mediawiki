@@ -1,6 +1,6 @@
 == Imput file ==
 
-The input file is just a text file. For the water molecule defined with a zmatrix using a succession of nameless, the input file is:
+The input file is just a text file. For the water molecule defined with a zmatrix using a succession of Fortran namelist, the input file is:
 
 <pre>
 &variables
