@@ -98,6 +98,18 @@ Two libraries are generated:
 * The first one, '''libTnumTana_ifort_opp1_omp1_lapack1_int4.a''', contains only Tnum-Tana subroutines. Therefore, other libraries are needed.
 * The second one, '''libTnumTanaFull_ifort_opp1_omp1_lapack1_int4.a''', contains everything.
 
+
+For the installation, on can use fpm ([https://fpm.fortran-lang.org Fortran Package Manager]). To build the library:
+
+```bash
+fpm build
+```
+ To run some tests with fpm:
+
+```bash
+fpm run Tnum90 --< TESTS/exa_TnumDriver/dat_driver0 > res
+```
+
 == References ==
 For TNUM, see:
 # Lauvergnat, D., & Nauts, A. (2002). Exact numerical computation of a kinetic energy operator in curvilinear coordinates. Journal of Chemical Physics, 116(19), 8560. [https://doi.org/10.1063/1.1469019]
