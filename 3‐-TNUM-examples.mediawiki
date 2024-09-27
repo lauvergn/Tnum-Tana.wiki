@@ -1,4 +1,4 @@
-== Simple $H_2O$ ==
+== $H_2O$ with a z-matrix ==
 
 The input file is just a text file. For the water molecule defined with a zmatrix using a succession of Fortran namelist, the input file is:
 <pre>
