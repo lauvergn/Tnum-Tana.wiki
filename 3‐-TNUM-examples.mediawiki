@@ -1,7 +1,7 @@
-== Simple H_2O {{math|{{radical|2}}}} ==
+== Simple H_2O ==
 
 The input file is just a text file. For the water molecule defined with a zmatrix using a succession of Fortran namelist, the input file is:
-
+{{math|{{radical|2}}}}
 <pre>
 &variables
          Old_Qtransfo=f
