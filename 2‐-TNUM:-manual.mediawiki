@@ -1,9 +1,12 @@
 == Introduction ==
+TNUM is mainly based on coordinates transformations (using chain rule) from the $Q_{act}$ coordinates to the Cartesian ones $X$. Then the metric tensors ($g_{i,j}$ or $g^{i,j}$) are built.
+
+== Input data ==
 The TNUM input data are read from Fortran namelist given from a text file or from the standard input.
 The input file contains three main parts:
 
-a) Read some general parameters for TNUM with the namelist "variables".
-b) Read several coordinates transformations.
-c) Read the reference geometry with the namelist "minimum".
+# Read some general parameters for TNUM with the namelist "variables".
+# Read several coordinates transformations.
+# Read the reference geometry with the namelist "minimum".
  
 
