@@ -11,5 +11,3 @@ The input file contains three main parts:
 # Read several coordinates transformations. These transformations are read from "out to in" direction. Therefore, the first transformation gives the Cartesian coordinates and the last transformation defined the active coordinates from the dynamical ones.
 # Read the reference geometry with the namelist "minimum".
  
-
-[[https://github.com/user-attachments/assets/08a03146-7518-42b3-be7b-348f43922ec9|TnumCoordinateTranformation]]
