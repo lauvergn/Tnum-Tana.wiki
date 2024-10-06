@@ -4,7 +4,7 @@ TNUM is mainly based on coordinates transformations (using chain rule) from the 
 Then, the metric tensors ($g_{i,j}$ or $g^{i,j}$) are built.
 
 == Input data ==
-The TNUM input data are read from Fortran [[https://cerfacs.fr/coop/fortran-namelist-workedex|namelist]] given from a text file or from the standard input.
+The TNUM input data are read from Fortran [[https://cerfacs.fr/coop/fortran-namelist-workedex | namelist ]] given from a text file or from the standard input.
 The input file contains three main parts:
 
 # Read some general parameters for TNUM with the namelist "variables".
