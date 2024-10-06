@@ -35,7 +35,7 @@ This namelist has various parameters, but most of them were used for the old coo
 | Tana || When possible the analytical KEO is generated (for polypsherical coordinates) || F
 |}
 
-For example this typical namelist with 3 coordinate transformations is:
+For example this is a typical namelist for 3 coordinate transformations:
 
 <pre>
  &variables
