@@ -36,7 +36,7 @@ $\int \psi^{*}(\mathbf{Q}) \psi(\mathbf{Q}) \tau_{def}=1$
 == Important remarks ==
 
 For a given numerical value of the set of coordinates, $\mathbf{Q}$, TNUM only computes:
-* The values of the metric tensor components, $G^{i,j}(\mathbf{Q})$ or $g_{i,j}(\mathbf{Q})$
+* The values of the metric tensor components, contravariant $G^{i,j}(\mathbf{Q})$ or covariant $g_{i,j}(\mathbf{Q})$
 * The values of the functions, $f_2^{i,j}(\mathbf{Q})$,  $f_1^{i}(\mathbf{Q})$ and $V_{ep}(\mathbf{Q})$
 * The values of the Body-Fixed Cartesian coordinates, $\mathbf{x}(\mathbf{Q})$ as function of the curvilinear ones $\mathbf{Q}$ (or the reverse).
 
