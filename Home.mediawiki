@@ -6,7 +6,11 @@ Furthermore, the library can compute the Cartesian coordinates, $\mathbf{x}$, fr
 
 Both codes share many functionalities, in particular for the input data file, and TNUM is used to check the exactness of TANA KEO.
 
-For instance, for the system N2-He in Jacobi (see the figure), the KEO is given by:
+For instance, for the system N2-He in Jacobi (see the figure)
+
+[[https://github.com/lauvergn/Tnum-Tana/blob/main/DOC/figs/Tnum-N2-He.png|Jacobi coordinates]]
+
+Then, the KEO is given by:
 
 
 
