@@ -13,8 +13,7 @@ For instance, for the system N2-He in Jacobi (see the figure)
 Then, the KEO is given by:
 
 
-
-== Kinetic Energy Operator with curvilinear coordinates ==
+# Kinetic Energy Operator with curvilinear coordinates
 
 The molecular system has $N_{at}$ atoms.
 
@@ -39,7 +38,7 @@ and a wave function, $\psi(\mathbf{Q})$, is normalized as follows:
 
 $\int \psi^{*}(\mathbf{Q}) \psi(\mathbf{Q}) \tau_{def}=1$
 
-== Important remarks ==
+# Important remarks
 
 For a given numerical value of the set of coordinates, $\mathbf{Q}$, TNUM only computes:
 * The values of the metric tensor components, contravariant $G^{i,j}(\mathbf{Q})$ or covariant $g_{i,j}(\mathbf{Q})$
@@ -54,7 +53,7 @@ Then these analytical expressions can be exported in several format:
 * MIDASCpp operator file
 * Fortan subroutines.
 
-== Installation ==
+#  Installation
 
 You can get the code from GitHub:
 * By cloning the repository
@@ -139,7 +138,7 @@ To run some tests with fpm:
 fpm run Tnum90 --< TESTS/exa_TnumDriver/dat_driver0 > res
 ```
 
-== References ==
+#  References
 For TNUM, see:
 # Lauvergnat, D., & Nauts, A. (2002). Exact numerical computation of a kinetic energy operator in curvilinear coordinates. Journal of Chemical Physics, 116(19), 8560. [https://doi.org/10.1063/1.1469019]
 # Marsili, E., Agostini, F., Nauts, A., & Lauvergnat, D. (2022). Quantum dynamics with curvilinear coordinates: models and kinetic energy operator. Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences, 380(2223). [https://doi.org/10.1098/rsta.2020.0388]
