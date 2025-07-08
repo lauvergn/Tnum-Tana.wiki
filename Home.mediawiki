@@ -1,24 +1,10 @@
-# Introduction
+TNUM and TANA are two components of a Fortran library or code that deal with Kinetic Energy Operators (KEO), $\hat{\mathbf{T}}$, in curvilinear coordinates, $\mathbf{Q}$, for molecular systems.
+Furthermore, the library can compute the Cartesian coordinates, $\mathbf{x}$, from the curvilinear ones (or the reverse). 
 
-TNUM and TANA are two components of a Fortran library or code that deal with Kinetic Energy Operators (KEO), $T$, in curvilinear coordinates, $Q$, for molecular systems.
-Furthermore, the library can compute the Cartesian coordinates, $X$, from the curvilinear ones (or the reverse). 
-
-* TANA computes $T$ analytically or the metric tensor. It is restricted to polyspherical coordinate types.
-* TNUM computes $T$, or more precisely, the metric tensor numerically but exactly using automatic differentiation techniques. In terms of curvilinear coordinates, TNUM can handle complicated curvilinear coordinates by adding coordinate transformations to the polyspherical or z-matrix coordinates. 
+* TANA computes $\hat{\mathbf{T}}$ analytically or the metric tensor. It is restricted to polyspherical coordinate types.
+* TNUM computes $\hat{\mathbf{T}}$, or more precisely, the metric tensor numerically but exactly using automatic differentiation techniques. In terms of curvilinear coordinates, TNUM can handle complicated curvilinear coordinates by adding coordinate transformations to the polyspherical or z-matrix coordinates. 
 
 Both codes share many functionalities, in particular for the input data file, and TNUM is used to check the exactness of TANA KEO.
-
- 
-== Introduction ==
-
-TNUM is a Fortran 90 library which enables to calculate numerically and exactly kinetic energy operator (KEO), $\hat{\mathbf{T}}$, or the metric tensor (covariant, $\mathbf{g}$, or contravariant, $\mathbf{G}$, components) using several kinds of curvilinear coordinates for a molecular system of any size, without build in limitation. Furthermore, it provides subroutines to transform values of curvilinear coordinates to Cartesian ones. The reverse is also possible for most of the situations.
-
-It can deal with reduced dimensionality KEO (rigid or flexible constraints or other approximations).
-With respect to similar approaches or codes, it is highly flexible in terms coordinates. One can add several coordinates transformations (no limitation) between the coordinates used for the dynamics ($\mathbf{Q}_{dyn}$ or $\mathbf{Q}_{act}$) and the Cartesian coordinates (body-fixed).
-The exactness is guaranteed by the automatic differentiation procedures used for all coordinate transformations (except one or two).
-
-
-TANA is a Fortran 90 library which generates analytical KEO for polyspherical coordinates (with ou without sub-systems). With TNUM, It shares the same input file.
 
 == Kinetic Energy Operator with curvilinear coordinates ==
 
@@ -54,9 +40,31 @@ For a given numerical value of the set of coordinates, $\mathbf{Q}$, TNUM only c
 
 '''However, TNUM does not compute the KEO action on a quantum state.'''
 
+TANA will compute the analytical expressions of $G^{i,j}(\mathbf{Q})$ or the $f_2^{i,j}(\mathbf{Q})$,  $f_1^{i}(\mathbf{Q})$ and $V_{ep}(\mathbf{Q})$ for polyspherical coordinates only and for specific isotopic masses.
+Then these analytical expressions can be exported in several format:
+* MCTDH operator file (Heidelberg or Quantic version). TANA has been primary designed for that.
+* MIDASCpp operator file
+* Fortan subroutines.
+
 == Installation ==
 
-The installation is simple with a makefile. However, we do not have an fully automatic procedure (like configure ...). The program uses some Fortran 2003 features. Therefore, the compilers gfortran or ifort need to be recent.
+You can get the code from GitHub:
+* By cloning the repository
+```bash
+git clone https://github.com/lauvergn/Tnum-Tana.git  local-directory
+```
+* Download a release with a browser  (https://github.com/lauvergn/Tnum-Tana/releases) or with "curl"
+```bash
+curl -LJ https://github.com/lauvergn/Tnum-Tana/archive/refs/tags/v0.8.zip --output Tnum-Tana-0.8.zip
+```
+
+You should get a zip Tnum-Tana-0.8.zip
+```bash
+unzip Tnum-Tana-0.8.zip
+```
+
+
+The compilation is simple with a makefile. The program uses some Fortran 2003 features. Therefore, the compilers gfortran or ifort need to be recent.
 
 For instance, the main executables can be built:
 
