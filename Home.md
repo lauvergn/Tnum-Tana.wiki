@@ -24,7 +24,9 @@ With TANA, the KEO can be exported in several formats. However, with TNUM, the n
 # Kinetic Energy Operator with curvilinear coordinates
 
 For a molecular system with $`N_{at}`$ atoms, $`\mathbf{Q}_{dyn}=[Q_{dyn}^1,Q_{dyn}^2,...,Q_{dyn}^{n+m}]`$ are the curvilinear coordinates associated with the internal deformation.
-$`n`$ are the number of active coordinates and it can be smaller than $`3Nat-6`$ when reduced dimensionality is used, i.e. the quantum dynamics is performed only with $`n`$ coordinates. $`m`$ are the number of inactive coordinates ($`n+m=3N_{at}-6`$). In full dimensionality $`m=0`$. These $`n`$ active coordinates, $`\mathbf{Q}_{act}=[Q_{act}^1,Q_{act}^2,...,Q_{act}^{n}]`$, will be call just $`\mathbf{Q}`$ in the following.
+* $`n`$ are the number of active coordinates. It can be smaller than $`3N_{at}-6`$ when reduced dimensionality is used, i.e. the quantum dynamics is performed only with $`n`$ coordinates. 
+* $`m`$ are the number of inactive coordinates ($`n+m=3N_{at}-6`$). In full dimensionality $`m=0`$. 
+These $`n`$ active coordinates, $`\mathbf{Q}_{act}=[Q_{act}^1,Q_{act}^2,...,Q_{act}^{n}]`$, will be call just $`\mathbf{Q}`$ in the following.
 
 There are several equivalent expressions for the deformation part of KEO:
 
@@ -54,18 +56,30 @@ and a wave function, $`\psi(\mathbf{Q})`$, is normalized as follows:
 
 # Important remarks
 
-For a given numerical value of the set of coordinates, $\mathbf{Q}$, TNUM only computes:
-* The values of the metric tensor components, contravariant $G^{i,j}(\mathbf{Q})$ or covariant $g_{i,j}(\mathbf{Q})$
-* The values of the functions, $f_2^{i,j}(\mathbf{Q})$,  $f_1^{i}(\mathbf{Q})$ and $V_{ep}(\mathbf{Q})$
-* The values of the Body-Fixed Cartesian coordinates, $\mathbf{x}(\mathbf{Q})$ as function of the curvilinear ones $\mathbf{Q}$ (or the reverse).
+For a given numerical value of the set of coordinates, $`\mathbf{Q}`$, TNUM only computes:
+* The values of the metric tensor components, contravariant $`G^{i,j}(\mathbf{Q})`$ or covariant $`g_{i,j}(\mathbf{Q})`$
+* The values of the functions, $`f_2^{i,j}(\mathbf{Q})`$, $`f_1^{i}(\mathbf{Q})`$ and $`V_{ep}(\mathbf{Q})`$
+* The values of the Body-Fixed Cartesian coordinates, $`\mathbf{x}(\mathbf{Q})`$ as function of the curvilinear ones $`\mathbf{Q}`$ (or the reverse).
 
 '''However, TNUM does not compute the KEO action on a quantum state.'''
 
-TANA will compute the analytical expressions of $G^{i,j}(\mathbf{Q})$ or the $f_2^{i,j}(\mathbf{Q})$,  $f_1^{i}(\mathbf{Q})$ and $V_{ep}(\mathbf{Q})$ for polyspherical coordinates only and for specific isotopic masses.
+TANA will compute the analytical expressions of $`G^{i,j}(\mathbf{Q})`$ or the $`f_2^{i,j}(\mathbf{Q})`$,  $`f_1^{i}(\mathbf{Q})`$ and $`V_{ep}(\mathbf{Q})`$ for polyspherical coordinates only and for specific isotopic masses.
 Then these analytical expressions can be exported in several format:
 * MCTDH operator file (Heidelberg or Quantic version). TANA has been primary designed for that.
 * MIDASCpp operator file
-* Fortan subroutines.
+* Fortan subroutines
+* Latex equation
+
+
+# References
+For TNUM, see:
+* Lauvergnat, D., & Nauts, A. (2002). Exact numerical computation of a kinetic energy operator in curvilinear coordinates. Journal of Chemical Physics, 116(19), 8560. [https://doi.org/10.1063/1.1469019]
+* Marsili, E., Agostini, F., Nauts, A., & Lauvergnat, D. (2022). Quantum dynamics with curvilinear coordinates: models and kinetic energy operator. Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences, 380(2223). [https://doi.org/10.1098/rsta.2020.0388]
+
+For TANA, see:
+* Ndong, M., Joubert-Doriol, L., Meyer, H.-D., Nauts, A., Gatti, F., & Lauvergnat, D. (2012). Automatic computer procedure for generating exact and analytical kinetic energy operators based on the polyspherical approach. The Journal of Chemical Physics, 136(3), 034107. [https://doi.org/10.1063/1.3675163]
+* Ndong, M., Nauts, A., Joubert-Doriol, L., Meyer, H., Gatti, F., & Lauvergnat, D. (2013). Automatic computer procedure for generating exact and analytical kinetic energy operators based on the polyspherical approach: General formulation and removal of singularities. The Journal of Chemical Physics, 139(20), 204107. [https://doi.org/10.1063/1.4828729]
+
 
 #  Installation
 
@@ -151,12 +165,3 @@ To run some tests with fpm:
 ```bash
 fpm run Tnum90 --< TESTS/exa_TnumDriver/dat_driver0 > res
 ```
-
-#  References
-For TNUM, see:
-# Lauvergnat, D., & Nauts, A. (2002). Exact numerical computation of a kinetic energy operator in curvilinear coordinates. Journal of Chemical Physics, 116(19), 8560. [https://doi.org/10.1063/1.1469019]
-# Marsili, E., Agostini, F., Nauts, A., & Lauvergnat, D. (2022). Quantum dynamics with curvilinear coordinates: models and kinetic energy operator. Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences, 380(2223). [https://doi.org/10.1098/rsta.2020.0388]
-
-For TANA, see:
-# Ndong, M., Joubert-Doriol, L., Meyer, H.-D., Nauts, A., Gatti, F., & Lauvergnat, D. (2012). Automatic computer procedure for generating exact and analytical kinetic energy operators based on the polyspherical approach. The Journal of Chemical Physics, 136(3), 034107. [https://doi.org/10.1063/1.3675163]
-# Ndong, M., Nauts, A., Joubert-Doriol, L., Meyer, H., Gatti, F., & Lauvergnat, D. (2013). Automatic computer procedure for generating exact and analytical kinetic energy operators based on the polyspherical approach: General formulation and removal of singularities. The Journal of Chemical Physics, 139(20), 204107. [https://doi.org/10.1063/1.4828729]
