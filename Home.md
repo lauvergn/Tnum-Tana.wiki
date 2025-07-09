@@ -133,7 +133,7 @@ make FC=ifort OMP=0 OPT=0 LAPACK=0 INT=4
   # INT=4/8 to change the default integer
 ```
 
-The library, '''libTnum-Tana_XXX_oppY_ompZ_lapackW_intV.a''' is created in the main directory.
+The library, _libTnum-Tana_XXX_oppY_ompZ_lapackW_intV.a_ is created in the main directory.
 Remarks : 
 
 * XXX is the compiller (gfortran, ifort ...)
@@ -142,7 +142,7 @@ Remarks :
 * W is 0 or 1 (lapack0 / lapack1: whitout/with lapack)
 * V is 4 or 8 (int4 / int8)
 
-If needed, the .mod files are in the '''obj/obj_XXX_oppY_ompZ_lapackW_intV''' directory.
+If needed, the .mod files are in the _obj/obj_XXX_oppY_ompZ_lapackW_intV_ directory.
 
 
 With the following example:
@@ -150,11 +150,11 @@ With the following example:
 make FC=ifort OMP=1 OPT=1 LAPACK=1 INT=4
 ```
 Two libraries are generated:
-* The first one, '''libTnum-Tana_ifort_opp1_omp1_lapack1_int4.a''', contains only Tnum-Tana subroutines. Therefore, other libraries are needed.
-* The second one, '''libTnumTanaFull_ifort_opp1_omp1_lapack1_int4.a''' or '''libTnumTanaFull.a''', contains everything.
+* The first one, _libTnum-Tana_ifort_opp1_omp1_lapack1_int4.a_, contains only Tnum-Tana subroutines. Therefore, other libraries are needed.
+* The second one, _libTnumTanaFull_ifort_opp1_omp1_lapack1_int4.a_ or _libTnumTanaFull.a_, contains everything.
 
 
-For the installation, on can use fpm ([https://fpm.fortran-lang.org Fortran Package Manager]). To build the library:
+For the installation, on can use [fpm](https://fpm.fortran-lang.org) (Fortran Package Manager). To build the library:
 
 ```bash
 fpm build
