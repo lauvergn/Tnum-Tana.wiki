@@ -19,10 +19,8 @@ Then, the deformation part of the KEO, $`\hat{\mathbf{T}}_{def}`$, and volume el
 
 # Kinetic Energy Operator with curvilinear coordinates
 
-The molecular system has $$N_{at}$$ atoms.
-
- $`\mathbf{Q}_{dyn}=[Q_{dyn}^1,Q_{dyn}^2,...,Q_{dyn}^{n+m}]`$ are the curvilinear coordinates associated with the internal deformation.
-$$n$$ are the number of active coordinates and it can be smaller than $$3Nat-6$$ when reduced dimensionality is used, i.e. the quantum dynamics is performed only with $n$ coordinates. $$m$$ are the number of inactive coordinates ($$n+m=3N_{at}-6$$). In full dimensionality $$m=0$$. These $$n$$ active coordinates, $$\mathbf{Q}_{act}=[Q_{act}^1,Q_{act}^2,...,Q_{act}^{n}]$$, will be call just $$\mathbf{Q}$$ in the following.
+For a molecular system with $`N_{at}`$ atoms, $`\mathbf{Q}_{dyn}=[Q_{dyn}^1,Q_{dyn}^2,...,Q_{dyn}^{n+m}]`$ are the curvilinear coordinates associated with the internal deformation.
+$`n`$ are the number of active coordinates and it can be smaller than $`3Nat-6`$ when reduced dimensionality is used, i.e. the quantum dynamics is performed only with $`n`$ coordinates. $`m`$ are the number of inactive coordinates ($`n+m=3N_{at}-6`$). In full dimensionality $`m=0`$. These $`n`$ active coordinates, $`\mathbf{Q}_{act}=[Q_{act}^1,Q_{act}^2,...,Q_{act}^{n}]`$, will be call just $`\mathbf{Q}`$ in the following.
 
 There are several equivalent expressions for the deformation part of KEO:
 
