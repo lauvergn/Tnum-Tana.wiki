@@ -10,6 +10,9 @@ For instance, for the system $$N_2-He$$ in Jacobi (see the figure) <img src="htt
 
 Then, the KEO is given by:
 
+```math
+\hat{\mathbf{T}}_{def}= -\frac{\hbar^2}{2} \left[ \frac{1}{M} \frac{\partial^2 }{\partial R^2} + \frac{1}{m} \frac{\partial^2 }{\partial r^2} + \left( \frac{1}{MR^2} + \frac{1}{mr^2}\right)\left( \sin^{-1}(\theta)\frac{\partial }{\partial \theta} \sin(\theta)\frac{\partial }{\partial \theta}\right)\right]
+```
 
 # Kinetic Energy Operator with curvilinear coordinates
 
