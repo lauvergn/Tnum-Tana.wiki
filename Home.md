@@ -1,12 +1,12 @@
-TNUM and TANA are two components of a Fortran library or code that deal with Kinetic Energy Operators (KEO), $`\hat{\mathbf{T}}$, in curvilinear coordinates, $`\mathbf{Q}`$, for molecular systems.
-Furthermore, the library can compute the Cartesian coordinates, $$\mathbf{x}$$, from the curvilinear ones (or the reverse). 
+TNUM and TANA are two components of a Fortran library or code that deal with Kinetic Energy Operators (KEO), $`\hat{\mathbf{T}}`$, in curvilinear coordinates, $`\mathbf{Q}`$, for molecular systems.
+Furthermore, the library can compute the Cartesian coordinates, $`\mathbf{x}`$, from the curvilinear ones (or the reverse). 
 
-* TANA computes $$\hat{\mathbf{T}}$$ analytically or the metric tensor. It is restricted to polyspherical coordinate types.
-* TNUM computes $$\hat{\mathbf{T}}$$, or more precisely, the metric tensor numerically but exactly using automatic differentiation techniques. In terms of curvilinear coordinates, TNUM can handle complicated curvilinear coordinates by adding coordinate transformations to the polyspherical or z-matrix coordinates. 
+* TANA computes $`\hat{\mathbf{T}}`$ analytically or the metric tensor. It is restricted to polyspherical coordinate types.
+* TNUM computes $`\hat{\mathbf{T}}`$, or more precisely, the metric tensor numerically but exactly using automatic differentiation techniques. In terms of curvilinear coordinates, TNUM can handle complicated curvilinear coordinates by adding coordinate transformations to the polyspherical or z-matrix coordinates. 
 
 Both codes share many functionalities, in particular for the input data file, and TNUM is used to check the exactness of TANA KEO.
 
-For instance, for the system $$N_2-He$$ in Jacobi (see the figure) <img src="https://github.com/lauvergn/Tnum-Tana/blob/main/DOC/figs/Tnum-N2-He.png" alt="Jacobi coordinates" width="200px" align="right" >
+For instance, for the system $`N_2-He`$ in Jacobi (see the figure) <img src="https://github.com/lauvergn/Tnum-Tana/blob/main/DOC/figs/Tnum-N2-He.png" alt="Jacobi coordinates" width="200px" align="right" >
 
 Then, the deformation part of the KEO, $`\hat{\mathbf{T}}_{def}`$, and volume element, $`\tau_{def}`$, is given by:
 
@@ -21,7 +21,7 @@ Then, the deformation part of the KEO, $`\hat{\mathbf{T}}_{def}`$, and volume el
 
 The molecular system has $$N_{at}$$ atoms.
 
- $$\mathbf{Q}_{dyn}=$$ $$[Q_{dyn}^1,Q_{dyn}^2,...,Q_{dyn}^{n+m}]$$ are the curvilinear coordinates associated with the internal deformation.
+ $`\mathbf{Q}_{dyn}=[Q_{dyn}^1,Q_{dyn}^2,...,Q_{dyn}^{n+m}]`$ are the curvilinear coordinates associated with the internal deformation.
 $$n$$ are the number of active coordinates and it can be smaller than $$3Nat-6$$ when reduced dimensionality is used, i.e. the quantum dynamics is performed only with $n$ coordinates. $$m$$ are the number of inactive coordinates ($$n+m=3N_{at}-6$$). In full dimensionality $$m=0$$. These $$n$$ active coordinates, $$\mathbf{Q}_{act}=[Q_{act}^1,Q_{act}^2,...,Q_{act}^{n}]$$, will be call just $$\mathbf{Q}$$ in the following.
 
 There are several equivalent expressions for the deformation part of KEO:
