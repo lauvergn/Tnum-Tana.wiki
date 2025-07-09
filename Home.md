@@ -16,6 +16,10 @@ Then, the deformation part of the KEO, $`\hat{\mathbf{T}}_{def}`$, and volume el
 ```math
 \tau_{def}=dR \cdot dr \cdot \sin(\theta)d\theta
 ```
+With TANA, the KEO can be exported in several formats. However, with TNUM, the numerical values of the metric tensor components or of the functions in front of the differential operators are computed at a given geometrical configuration (i.e., numerical values of the internal coordinates, $`\mathbf{Q}=[R, r, \theta]`$).
+
+
+
 
 # Kinetic Energy Operator with curvilinear coordinates
 
@@ -24,21 +28,29 @@ $`n`$ are the number of active coordinates and it can be smaller than $`3Nat-6`$
 
 There are several equivalent expressions for the deformation part of KEO:
 
-$\hat{\mathbf{T}}_{def} = \frac{-\hbar^2}{2} \sum{_{i,j}^{n,n}} \frac{1}{\rho(\mathbf{Q})} \frac{\partial}{\partial Q_i} \rho(\mathbf{Q})G^{i,j}(\mathbf{Q}) \frac{\partial}{\partial Q_j} + V_{ep}(\mathbf{Q})$
+```math
+\hat{\mathbf{T}}_{def} = \frac{-\hbar^2}{2} \sum{_{i,j}^{n,n}} \frac{1}{\rho(\mathbf{Q})} \frac{\partial}{\partial Q_i} \rho(\mathbf{Q})G^{i,j}(\mathbf{Q}) \frac{\partial}{\partial Q_j} + V_{ep}(\mathbf{Q})
+```
+```math
+\hat{\mathbf{T}}_{def} = \sum{_{i \geq j}^{n,n}} f_2^{i,j}(\mathbf{Q}) \frac{\partial^2}{\partial Q_i \partial Q_j} + \sum{^n_i} f_1^{i}(\mathbf{Q}) \frac{\partial}{\partial Q_i} +V_{ep}(\mathbf{Q})
+```
 
-$\hat{\mathbf{T}}_{def} = \sum{_{i \geq j}^{n,n}} f_2^{i,j}(\mathbf{Q}) \frac{\partial^2}{\partial Q_i \partial Q_j} + \sum{^n_i} f_1^{i}(\mathbf{Q}) \frac{\partial}{\partial Q_i} +V_{ep}(\mathbf{Q})$
+The presence of the extra-potential term, $`V_{ep}(\mathbf{Q})`$, is due to the use of a non-Euclidean volume element. For both expressions, the volume element (non-Euclidean) is:
 
-The presence of the extra-potential term, $V_{ep}(\mathbf{Q})$, is due to the use of a non-Euclidean volume element. For both expressions, the volume element (non-Euclidean) is:
-
-$\tau_{def} = \rho(\mathbf{Q}) dQ_1 \cdot dQ_2 \cdots dQ_n$
+```math
+\tau_{def} = \rho(\mathbf{Q}) dQ_1 \cdot dQ_2 \cdots dQ_n
+```
 
 With this volume element, the scalar product is defined as follows:
 
-$\int \psi^{*}(\mathbf{Q}) \phi(\mathbf{Q}) \tau_{def}$
+```math
+\int \psi^{*}(\mathbf{Q}) \phi(\mathbf{Q}) \tau_{def}
+```
+and a wave function, $`\psi(\mathbf{Q})`$, is normalized as follows: 
 
-and a wave function, $\psi(\mathbf{Q})$, is normalized as follows: 
-
-$\int \psi^{*}(\mathbf{Q}) \psi(\mathbf{Q}) \tau_{def}=1$
+```math
+\int \psi^{*}(\mathbf{Q}) \psi(\mathbf{Q}) \tau_{def}=1
+```
 
 # Important remarks
 
