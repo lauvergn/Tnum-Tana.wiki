@@ -61,12 +61,12 @@ For a given numerical value of the set of coordinates, $`\mathbf{Q}`$, TNUM only
 * The values of the functions, $`f_2^{i,j}(\mathbf{Q})`$, $`f_1^{i}(\mathbf{Q})`$ and $`V_{ep}(\mathbf{Q})`$
 * The values of the Body-Fixed Cartesian coordinates, $`\mathbf{x}(\mathbf{Q})`$ as function of the curvilinear ones $`\mathbf{Q}`$ (or the reverse).
 
-'''However, TNUM does not compute the KEO action on a quantum state.'''
+**However, TNUM does not compute the KEO action on a quantum state.**
 
 TANA will compute the analytical expressions of $`G^{i,j}(\mathbf{Q})`$ or the $`f_2^{i,j}(\mathbf{Q})`$,  $`f_1^{i}(\mathbf{Q})`$ and $`V_{ep}(\mathbf{Q})`$ for polyspherical coordinates only and for specific isotopic masses.
 Then these analytical expressions can be exported in several format:
-* MCTDH operator file (Heidelberg or Quantic version). TANA has been primary designed for that.
-* MIDASCpp operator file
+* MCTDH operator file ([Heidelberg](https://www.pci.uni-heidelberg.de/tc/mctdh.html) or [Quantic](https://www2.chem.ucl.ac.uk/worthgrp/quantics/doc/index.html) version). TANA has been primary designed for that.
+* [MidasCpp](https://midascpp.gitlab.io) operator file
 * Fortan subroutines
 * Latex equation
 
