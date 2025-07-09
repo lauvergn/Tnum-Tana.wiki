@@ -6,7 +6,7 @@ Furthermore, the library can compute the Cartesian coordinates, $`\mathbf{x}`$, 
 
 Both codes share many functionalities, in particular for the input data file, and TNUM is used to check the exactness of TANA KEO.
 
-For instance, for the system $`N_2-He`$ in Jacobi (see the figure) <img src="https://github.com/lauvergn/Tnum-Tana/blob/main/DOC/figs/Tnum-N2-He.png" alt="Jacobi coordinates" width="200px" align="right" >
+For instance, the system, $`N_2-He`$, is described in Jacobi coordinates (see the figure) <img src="https://github.com/lauvergn/Tnum-Tana/blob/main/DOC/figs/Tnum-N2-He.png" alt="Jacobi coordinates" width="200px" align="right" >
 
 Then, the deformation part of the KEO, $`\hat{\mathbf{T}}_{def}`$, and volume element, $`\tau_{def}`$, is given by:
 
@@ -73,12 +73,12 @@ Then these analytical expressions can be exported in several format:
 
 # References
 For TNUM, see:
-* Lauvergnat, D., & Nauts, A. (2002). Exact numerical computation of a kinetic energy operator in curvilinear coordinates. Journal of Chemical Physics, 116(19), 8560. [https://doi.org/10.1063/1.1469019]
-* Marsili, E., Agostini, F., Nauts, A., & Lauvergnat, D. (2022). Quantum dynamics with curvilinear coordinates: models and kinetic energy operator. Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences, 380(2223). [https://doi.org/10.1098/rsta.2020.0388]
+* Lauvergnat, D., & Nauts, A. (2002). Exact numerical computation of a kinetic energy operator in curvilinear coordinates. [Journal of Chemical Physics, 116(19), 8560](https://doi.org/10.1063/1.1469019).
+* Marsili, E., Agostini, F., Nauts, A., & Lauvergnat, D. (2022). Quantum dynamics with curvilinear coordinates: models and kinetic energy operator. [Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences, 380(2223)](https://doi.org/10.1098/rsta.2020.0388).
 
 For TANA, see:
-* Ndong, M., Joubert-Doriol, L., Meyer, H.-D., Nauts, A., Gatti, F., & Lauvergnat, D. (2012). Automatic computer procedure for generating exact and analytical kinetic energy operators based on the polyspherical approach. The Journal of Chemical Physics, 136(3), 034107. [https://doi.org/10.1063/1.3675163]
-* Ndong, M., Nauts, A., Joubert-Doriol, L., Meyer, H., Gatti, F., & Lauvergnat, D. (2013). Automatic computer procedure for generating exact and analytical kinetic energy operators based on the polyspherical approach: General formulation and removal of singularities. The Journal of Chemical Physics, 139(20), 204107. [https://doi.org/10.1063/1.4828729]
+* Ndong, M., Joubert-Doriol, L., Meyer, H.-D., Nauts, A., Gatti, F., & Lauvergnat, D. (2012). Automatic computer procedure for generating exact and analytical kinetic energy operators based on the polyspherical approach. [The Journal of Chemical Physics, 136(3), 034107](https://doi.org/10.1063/1.3675163).
+* Ndong, M., Nauts, A., Joubert-Doriol, L., Meyer, H., Gatti, F., & Lauvergnat, D. (2013). Automatic computer procedure for generating exact and analytical kinetic energy operators based on the polyspherical approach: General formulation and removal of singularities. [The Journal of Chemical Physics, 139(20), 204107](https://doi.org/10.1063/1.4828729).
 
 
 #  Installation
