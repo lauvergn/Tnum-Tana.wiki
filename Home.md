@@ -65,7 +65,7 @@ For a given numerical value of the set of coordinates, $`\mathbf{Q}`$, TNUM only
 
 TANA will compute the analytical expressions of $`G^{i,j}(\mathbf{Q})`$ or the $`f_2^{i,j}(\mathbf{Q})`$,  $`f_1^{i}(\mathbf{Q})`$ and $`V_{ep}(\mathbf{Q})`$ for polyspherical coordinates only and for specific isotopic masses.
 Then these analytical expressions can be exported in several format:
-* MCTDH operator file ([Heidelberg](https://www.pci.uni-heidelberg.de/tc/mctdh.html) or [Quantic](https://www2.chem.ucl.ac.uk/worthgrp/quantics/doc/index.html) version). TANA has been primary designed for that.
+* MCTDH operator file ([Heidelberg](https://www.pci.uni-heidelberg.de/tc/mctdh.html) or [Quantics](https://www2.chem.ucl.ac.uk/worthgrp/quantics/doc/index.html) version). TANA has been primary designed for that.
 * [MidasCpp](https://midascpp.gitlab.io) operator file
 * Fortan subroutines
 * Latex equation
