@@ -1,4 +1,4 @@
-TNUM and TANA are two components of a Fortran library or code that deal with Kinetic Energy Operators (KEO), $$\hat{\mathbf{T}}$$, in curvilinear coordinates, \(\mathbf{Q}\), for molecular systems.
+TNUM and TANA are two components of a Fortran library or code that deal with Kinetic Energy Operators (KEO), $$\hat{\mathbf{T}}$$, in curvilinear coordinates, $`\mathbf{Q}`$, for molecular systems.
 Furthermore, the library can compute the Cartesian coordinates, $$\mathbf{x}$$, from the curvilinear ones (or the reverse). 
 
 * TANA computes $$\hat{\mathbf{T}}$$ analytically or the metric tensor. It is restricted to polyspherical coordinate types.
