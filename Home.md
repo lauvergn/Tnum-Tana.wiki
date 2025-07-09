@@ -1,4 +1,4 @@
-TNUM and TANA are two components of a Fortran library or code that deal with Kinetic Energy Operators (KEO), $$\hat{\mathbf{T}}$$, in curvilinear coordinates, $`\mathbf{Q}`$, for molecular systems.
+TNUM and TANA are two components of a Fortran library or code that deal with Kinetic Energy Operators (KEO), $`\hat{\mathbf{T}}$, in curvilinear coordinates, $`\mathbf{Q}`$, for molecular systems.
 Furthermore, the library can compute the Cartesian coordinates, $$\mathbf{x}$$, from the curvilinear ones (or the reverse). 
 
 * TANA computes $$\hat{\mathbf{T}}$$ analytically or the metric tensor. It is restricted to polyspherical coordinate types.
@@ -8,7 +8,7 @@ Both codes share many functionalities, in particular for the input data file, an
 
 For instance, for the system $$N_2-He$$ in Jacobi (see the figure) <img src="https://github.com/lauvergn/Tnum-Tana/blob/main/DOC/figs/Tnum-N2-He.png" alt="Jacobi coordinates" width="200px" align="right" >
 
-Then, the deformation part of the KEO, $$\hat{\mathbf{T}}_{def}$$, and volume element, $$\tau_{def}$$, is given by:
+Then, the deformation part of the KEO, $`\hat{\mathbf{T}}_{def}`$, and volume element, $`\tau_{def}`$, is given by:
 
 ```math
 \hat{\mathbf{T}}_{def}= -\frac{\hbar^2}{2} \left[ \frac{1}{M} \frac{\partial^2 }{\partial R^2} + \frac{1}{m} \frac{\partial^2 }{\partial r^2} + \left( \frac{1}{MR^2} + \frac{1}{mr^2}\right)\left( \sin^{-1}(\theta)\frac{\partial }{\partial \theta} \sin(\theta)\frac{\partial }{\partial \theta}\right)\right]
