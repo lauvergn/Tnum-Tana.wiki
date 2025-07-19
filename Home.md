@@ -90,16 +90,16 @@ git clone https://github.com/lauvergn/Tnum-Tana.git  local-directory
 ```
 * Download a release with a browser  (https://github.com/lauvergn/Tnum-Tana/releases) or with "curl"
 ```bash
-curl -LJ https://github.com/lauvergn/Tnum-Tana/archive/refs/tags/v0.8.zip --output Tnum-Tana-0.8.zip
+curl -LJ https://github.com/lauvergn/Tnum-Tana/archive/refs/tags/v0.9.zip --output Tnum-Tana-0.9.zip
 ```
 
-You should get a zip Tnum-Tana-0.8.zip
+You should get a zip Tnum-Tana-0.9.zip
 ```bash
-unzip Tnum-Tana-0.8.zip
+unzip Tnum-Tana-0.9.zip
 ```
 
 
-The compilation is simple with a makefile. The program uses some Fortran 2003 features. Therefore, the compilers gfortran or ifort need to be recent.
+The compilation is simple with a makefile. The program uses some Fortran 2003 features. Therefore, the compilers gfortran (working with gfortran-11 or above) or ifort need to be recent.
 
 For instance, the main executables can be built:
 
