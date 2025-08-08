@@ -31,10 +31,10 @@ Then, the vector coordinates are defined as spherical coordinates (with subtleti
 
 # Input data
 
-As for TNUM, the TANA input data are read from Fortran [https://cerfacs.fr/coop/fortran-namelist-workedex namelist ] given from a text file or from the standard input.
+As for TNUM, the TANA input data are read from Fortran [namelist](https://cerfacs.fr/coop/fortran-namelist-workedex) given from a text file or from the standard input.
 The input file contains three main parts:
 1. Read some general parameters for TANA/TNUM with the namelist "variables".
-2. Read three and only three coordinates transformations ($Tr_t$); These transformations are read from "out-to-in" direction. The first transformation gives the Cartesian coordinates and the last transformation defined the active coordinates from the dynamical ones.[[https://github.com/lauvergn/Tnum-Tana/blob/main/DOC/figs/Tana-AllQtransfo.png|Tana-CoordinateTransformation]]
+2. Read three and only three coordinates transformations ($Tr_t$ the Cartesian transformation, $Tr_{cart}$, is not read). These transformations are read from "out-to-in" direction. The first transformation gives the Cartesian coordinates and the last transformation defined the active coordinates from the dynamical ones.[[https://github.com/lauvergn/Tnum-Tana/blob/main/DOC/figs/Tana-AllQtransfo.png|Tana-CoordinateTransformation]]
 3. Read the reference geometry with the namelist "minimum".
  
 ## A) namelist "variables"
