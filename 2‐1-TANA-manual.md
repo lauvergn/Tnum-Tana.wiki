@@ -19,6 +19,7 @@ For $`N_2-He`$, the TANA KEO in the MCTDH format is:
 -7.8321809119980541d-005 |2   dq^2
 
 ```
+The input file can be downloaded here.
 
 For 
 a given molecular system composed of $`N_{at}`$ atoms, two steps are required to define the polyspherical coordinates:
