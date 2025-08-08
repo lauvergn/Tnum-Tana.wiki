@@ -19,7 +19,7 @@ For $`N_2-He`$, the TANA KEO in the MCTDH format is:
 -7.8321809119980541d-005 |2   dq^2
 
 ```
-The input file can be downloaded here.
+The input file can be downloaded here: [[https://github.com/lauvergn/Tnum-Tana/blob/main/DOC/data/dat_jacobiN2-He|dat_jacobiN2-He]]
 
 For 
 a given molecular system composed of $`N_{at}`$ atoms, two steps are required to define the polyspherical coordinates:
