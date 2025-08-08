@@ -41,25 +41,20 @@ The input file contains three main parts:
 
 This namelist has various parameters, but most of them were used for the old coordinate transformation procedure. They are retained for the compatibility with previous input data files.
 
-{| class="wikitable" style="margin:auto"
-|+ <small>Main keywords/parameters</small>
-|-
-! keywords !! action !! default
-|-
-| Old_Qtransfo || Enables the use of the old coordinate transformations. You MUST set this parameter to F || T (.TRUE.)
-|-
-| nb_Qtransfo || Number of coordinate transformations. The minimum number is 2 || 0
-|-
-| Cart_Transfo || enables to read the Cartesian transformation (for Eckart mainly). It cannot be use with TANA (wrong result for the overall rotation). || F (.FALSE.)
-|-
-| nrho || Volume element selection: (i) nrho=0, Euclidian, $\rho(\mathbf{Q})=Jac(\mathbf{Q})$. To be use only for checking purpose. (ii) nrho=1: Wilson, $\rho(\mathbf{Q})=1$. (iii) nrho=2: product of 1D-volume element: $dR.d\phi.sin(\theta)d\theta$ or adapted to the basis set (ElVibRot) || 2
-|-
-| WriteT || When the value is set to T, the subroutines writes the KEO (f2, f1 or GG, g …). To be used only for checking purpose. || F
-|-
-| JJ || Enables to print the KEO for J>0 (rotation and Coriolis) for TNUM and TANA. || 0
-|-
-| Tana || When possible the analytical KEO is generated (for polypsherical coordinates) || F
-|}
+| Old_Qtransfo | Enables the use of the old coordinate transformations. You MUST set this parameter to F | T (.TRUE.) |
+|----|----|----|
+| nb_Qtransfo | Number of coordinate transformations. The minimum number is 2 | 0 |
+|----|----|----|
+| Cart_Transfo | enables to read the Cartesian transformation (for Eckart mainly). It cannot be use with TANA (wrong result for the overall rotation). | F (.FALSE.) |
+|----|----|----|
+| nrho | Volume element selection: (i) nrho=0, Euclidian, $\rho(\mathbf{Q})=Jac(\mathbf{Q})$. To be use only for checking purpose. (ii) nrho=1: Wilson, $\rho(\mathbf{Q})=1$. (iii) nrho=2: product of 1D-volume element: $dR.d\phi.sin(\theta)d\theta$ or adapted to the basis set (ElVibRot) | 2 |
+|----|----|----|
+| WriteT | When the value is set to T, the subroutines writes the KEO (f2, f1 or GG, g …). To be used only for checking purpose. | F |
+|----|----|----|
+| JJ | Enables to print the KEO for J>0 (rotation and Coriolis) for TNUM and TANA. | 0 |
+|----|----|----|
+| Tana | When possible the analytical KEO is generated (for polypsherical coordinates) | F |
+|----|----|----|
 
 For example this is a typical namelist for 3 coordinate transformations:
 
