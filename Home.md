@@ -98,7 +98,7 @@ You should get a zip Tnum-Tana-0.9.zip
 unzip Tnum-Tana-0.9.zip
 ```
 
-
+##  Compilation with a makefile
 The compilation is simple with a makefile. The program uses some Fortran 2003 features. Therefore, the compilers gfortran (working with gfortran-11 or above) or ifort need to be recent.
 
 For instance, the main executables can be built:
@@ -153,6 +153,8 @@ Two libraries are generated:
 * The first one, _libTnum-Tana_ifort_opp1_omp1_lapack1_int4.a_, contains only Tnum-Tana subroutines. Therefore, other libraries are needed.
 * The second one, _libTnumTanaFull_ifort_opp1_omp1_lapack1_int4.a_ or _libTnumTanaFull.a_, contains everything.
 
+
+##  Compilation with fpm
 
 For the installation, on can use [fpm](https://fpm.fortran-lang.org) (Fortran Package Manager). To build the library:
 
