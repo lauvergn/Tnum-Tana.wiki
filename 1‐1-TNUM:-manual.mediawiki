@@ -26,7 +26,7 @@ This namelist has various parameters, but most of them were used for the old coo
 |-
 | Cart_Transfo || enables to read the Cartesian transformation (for Eckart mainly). It cannot be use with TANA (wrong result for the overall rotation). || F (.FALSE.)
 |-
-| Cart_Type || a string of characters which enables to select the Cartesian coordinate frame. Currently 3 options are possible: (i) "BF" for Cartesian coordinates in the Body-Fixed frame. The number of dynamical coordinates is 3Nat-6 or 3Nat-5. (ii) "SF" for Cartesian coordinates in the Space-Fixed frame. 2 or 3 Euler angles are added to the dynamical coordinates. (iii) "LF" for Cartesian coordinates in the Laboratory-Fixed frame. 3 Cartesian coordinates of the center-of-mass are added to the dynamical coordinates. || "BF"
+| Cart_Type || a string of characters which enables to select the Cartesian coordinate frame. Currently 3 options are possible: (i) "BF" for Cartesian coordinates in the Body-Fixed frame. The number of dynamical coordinates is $`3N_{at}-6`$ or $`3N_{at}-5`$. (ii) "SF" for Cartesian coordinates in the Space-Fixed frame. 2 or 3 Euler angles are added to the dynamical coordinates. (iii) "LF" for Cartesian coordinates in the Laboratory-Fixed frame. 3 Cartesian coordinates of the center-of-mass are added to the dynamical coordinates. || "BF"
 |-
 | nrho || Volume element selection: (i) nrho=0, Euclidian, $\rho(\mathbf{Q})=Jac(\mathbf{Q})$. To be use only for checking purpose. (ii) nrho=1: Wilson, $\rho(\mathbf{Q})=1$. (iii) nrho=2: product of 1D-volume element: $dR.d\phi.sin(\theta)d\theta$ or adapted to the basis set (ElVibRot) || 2
 |-
