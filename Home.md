@@ -99,7 +99,11 @@ unzip Tnum-Tana-0.9.zip
 ```
 
 ##  Compilation with a makefile
-The compilation is simple with a makefile. The program uses some Fortran 2003 features. Therefore, the compilers gfortran (working with gfortran-11 or above) or ifort need to be recent.
+The installation is simple with a makefile. However, we do not have an fully automatic procedure (like configure ...). The program uses some Fortran 2003 features. Therefore, the compilers gfortran need to be recent. The code has been tested with the following compilers:
+
+* gfortran (version 11 and above)
+* ifx(2024)
+* nagfor (nAG compiler version 7.1)
 
 For instance, the main executables can be built:
 
