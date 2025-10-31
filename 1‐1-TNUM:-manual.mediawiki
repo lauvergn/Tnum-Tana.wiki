@@ -61,8 +61,11 @@ Then, several other transformations can be added between the first and the last 
 The last transformation enables to define the "active/inactive" coordinates. It is not really a transformation, but it defines the coordinates used in the dynamics.
 
 The difference between “dynamical coordinates” and “active coordinates” are:
+
 1. dynamical coordinates ($\mathbf{Q}_{dyn}$): the constrained (type 0, 100, 20) and not-constrained (type 1) coordinates are not re-ordered.
+
 2. active coordinates ($\mathbf{Q}_{act}=\mathbf{Q}$): the constrained (type 0, 100, 20) and not-constrained (type 1) coordinates are re-ordered.
+
 For example, for a molecule with three coordinates, the “active” coordinate transformation is:
 
 <pre>
@@ -76,7 +79,25 @@ The second coordinate is constrained to some value (rigid constraint, type=0) wh
 
 - The active coordinates are the first and the third coordinates and the order is (1,3,2), the constrained coordinate is added at the end.
 
-The coordinate transformation is selected through the namelist "Coord_transfo" with some parameters:
+The coordinate transformation is selected through the namelist *Coord_transfo* with some parameters:
 
+
+{| class="wikitable" style="margin:auto"
+|+ <small>Main keywords/parameters of *Coord_transfo* </small>
+|-
+! keywords !! action !! default
+|-
+| name_transfo || name of the transformation || no-default
+|-
+| nat || number of atoms (for *zmat*, *bunch*, *bunch_poly* or *QTOX_ana*) with dummy atoms. It has to be greater or equal than 2. || 0
+|-
+| nb_vect || number of vector for polyspherical coordinates (for *bunch* or *bunch_poly*). It has to be greater or equal than 1. If nb_vect is not defined, nb_vect is set to $nat-1$ || 0
+|-
+| nb_X || number of dummy atoms (center of mass, Radau …). Used in the namelists, *bunch* (with “inTOout=f”) and *bunch_poly*. || 0
+|-
+| opt_transfo || option of some transformations. || 0
+|-
+| skip_transfo  ||If T (.TRUE.) it enables to skip the transformation (checking purpose) || F
+|}
 
 
