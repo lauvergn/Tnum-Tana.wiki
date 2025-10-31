@@ -55,7 +55,26 @@ As mentioned above, the coordinate transformations are read in the "out-to-in" d
 Therefore, the first read transformation must give Cartesian coordinates in a given frame from some curvilinear coordinates.
 Without a Cartesian transformation, this frame is parallel to the Body-fixed frame (BF). In this case, the transformation (translation) from F to BF is done automatically. If one wants to use the Eckart conditions, a Cartesian transformation must be added.
 
-Then, several other transformations can be added between the first and the last one, and each transformation is used in TNUM with an input set ($\mathbf{Q}_t$) and an output set ($\mathbf{Q}_{t-1}$) of coordinates: $\mathbf{Q}_{t-1}=Tr_t \cdot \mathbf{Q}_t$ (see Scheme V.2-2). For most of the transformation, the inverse transformation is available: $\mathbf{Q}_t=Tr_t^{-1} \cdot \mathbf{Q}_{t-1}$.
+Then, several other transformations can be added between the first and the last one, and each transformation is used in TNUM with an input set ($\mathbf{Q}_t$) and an output set ($\mathbf{Q}_{t-1}$) of coordinates: $\mathbf{Q}_{t-1}=Tr_t \cdot \mathbf{Q}_t$ (see Scheme below). For most of the transformations, the inverse transformation is available: $\mathbf{Q}_t=Tr_t^{-1} \cdot \mathbf{Q}_{t-1}$.
 [[https://github.com/lauvergn/Tnum-Tana/blob/main/DOC/figs/Tnum-Qtransfo.png|CoordinateTransformation]]
+
+The last transformation enables to define the "active/inactive" coordinates. It is not really a transformation, but it defines the coordinates used in the dynamics.
+
+The difference between “dynamical coordinates” and “active coordinates” are:
+1. dynamical coordinates ($\mathbf{Q}_{dyn}$): the constrained (type 0, 100, 20) and not-constrained (type 1) coordinates are not re-ordered.
+2. active coordinates ($\mathbf{Q}_{act}=\mathbf{Q}$): the constrained (type 0, 100, 20) and not-constrained (type 1) coordinates are re-ordered.
+For example, for a molecule with three coordinates, the “active” coordinate transformation is:
+
+<pre>
+&Coord_transfo name_transfo='active' /
+1 0 1
+</pre>
+
+The second coordinate is constrained to some value (rigid constraint, type=0) while the first and the third coordinates are active i.e. used in the dynamics (type=1). 
+- The dynamical coordinates are in the following order (1,2,3), the order of the previous transformation
+- The active coordinates are the first and the third coordinates and the order is (1,3,2), the constrained coordinate is added at the end.
+
+The coordinate transformation is selected through the namelist "Coord_transfo" with some parameters:
+
 
 
