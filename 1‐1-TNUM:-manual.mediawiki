@@ -55,7 +55,7 @@ As mentioned above, the coordinate transformations are read in the "out-to-in" d
 Therefore, the first read transformation must give Cartesian coordinates in a given frame from some curvilinear coordinates.
 Without a Cartesian transformation, this frame is parallel to the Body-fixed frame (BF). In this case, the transformation (translation) from F to BF is done automatically. If one wants to use the Eckart conditions, a Cartesian transformation must be added.
 
-Then, several other transformations can be added between the first and the last one, and each transformation is used in TNUM with an input set ($Q_t$) and an output set ($Q_{t-1}$) of coordinates: $Q_{t-1}=Tr_t \cdot Q_t$ (see Scheme V.2-2). For most of the transformation, the inverse transformation is available: $Q_t=Tr_t^{-1} \cdot Q_{t-1}$.
+Then, several other transformations can be added between the first and the last one, and each transformation is used in TNUM with an input set ($\mathbf{Q}_t$) and an output set ($\mathbf{Q}_{t-1}$) of coordinates: $\mathbf{Q}_{t-1}=Tr_t \cdot \mathbf{Q}_t$ (see Scheme V.2-2). For most of the transformation, the inverse transformation is available: $\mathbf{Q}_t=Tr_t^{-1} \cdot \mathbf{Q}_{t-1}$.
 [[https://github.com/lauvergn/Tnum-Tana/blob/main/DOC/figs/Tnum-Qtransfo.png|CoordinateTransformation]]
 
 
