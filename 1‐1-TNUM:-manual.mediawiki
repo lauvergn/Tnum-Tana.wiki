@@ -48,3 +48,14 @@ For example this is a typical namelist for 3 coordinate transformations:
 </pre>
 
 === B) namelist "Coord_transfo" ===
+
+Several coordinate transformations can be linked together. The number is defined with *nb_transfo* in the previous namelist *variables*. 
+As mentioned above, the coordinate transformations are read in the "out-to-in" direction. 
+
+Therefore, the first read transformation must give Cartesian coordinates in a given frame from some curvilinear coordinates.
+Without a Cartesian transformation, this frame is parallel to the Body-fixed frame (BF). In this case, the transformation (translation) from F to BF is done automatically. If one wants to use the Eckart conditions, a Cartesian transformation must be added.
+
+Then, several other transformations can be added between the first and the last one, and each transformation is used in TNUM with an input set ($Q_t$) and an output set ($Q_{t-1}$) of coordinates: $Q_{t-1}=Tr_t \cdot Q_t$ (see Scheme V.2-2). For most of the transformation, the inverse transformation is available: $Q_t=Tr_t^{-1} \cdot Q_{t-1}$.
+[[https://github.com/lauvergn/Tnum-Tana/blob/main/DOC/figs/Tnum-Qtransfo.png|CoordinateTransformation]]
+
+
