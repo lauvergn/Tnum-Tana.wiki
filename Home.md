@@ -59,7 +59,7 @@ and a wave function, $`\psi(\mathbf{Q})`$, is normalized as follows:
 For a given numerical value of the set of coordinates, $`\mathbf{Q}`$, TNUM only computes:
 * The values of the metric tensor components, contravariant $`G^{i,j}(\mathbf{Q})`$ or covariant $`g_{i,j}(\mathbf{Q})`$
 * The values of the functions, $`f_2^{i,j}(\mathbf{Q})`$, $`f_1^{i}(\mathbf{Q})`$ and $`V_{ep}(\mathbf{Q})`$
-* The values of the Body-Fixed Cartesian coordinates, $`\mathbf{x}(\mathbf{Q})`$ as function of the curvilinear ones $`\mathbf{Q}`$ (or the reverse).
+* The values of the Body-Fixed (or Laboratory-Fixed or Space-Fixed) Cartesian coordinates, $`\mathbf{x}(\mathbf{Q})`$ as function of the curvilinear ones $`\mathbf{Q}`$ (or the reverse).
 
 **However, TNUM does not compute the KEO action on a quantum state.**
 
