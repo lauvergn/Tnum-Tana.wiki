@@ -107,4 +107,4 @@ The following table gives the list of most available transformations:
 ! name of the transformation !! brief description !! input data !! remarks
 |-
 | '''zmat''' || Define the usual z-matrix transformation like in most of the quantum chemistry codes. Dummy atoms (without mass) can be used. You can mix spherical coordinates and Cartesian ones. || nat MUST be defined. Then, nat lines are read. || It must be one of the first transformation.
-|-
+|}
