@@ -70,8 +70,10 @@ For example, for a molecule with three coordinates, the “active” coordinate 
 1 0 1
 </pre>
 
-The second coordinate is constrained to some value (rigid constraint, type=0) while the first and the third coordinates are active i.e. used in the dynamics (type=1). 
+The second coordinate is constrained to some value (rigid constraint, type=0) while the first and the third coordinates are active i.e. used in the dynamics (type=1).
+
 - The dynamical coordinates are in the following order (1,2,3), the order of the previous transformation
+
 - The active coordinates are the first and the third coordinates and the order is (1,3,2), the constrained coordinate is added at the end.
 
 The coordinate transformation is selected through the namelist "Coord_transfo" with some parameters:
