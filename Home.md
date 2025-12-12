@@ -154,8 +154,8 @@ With the following example:
 make FC=ifort OMP=1 OPT=1 LAPACK=1 INT=4
 ```
 Two libraries are generated:
-* The first one, _libTnum-Tana_ifort_opp1_omp1_lapack1_int4.a_, contains only Tnum-Tana subroutines. Therefore, other libraries are needed.
-* The second one, _libTnumTanaFull_ifort_opp1_omp1_lapack1_int4.a_ or _libTnumTanaFull.a_, contains everything.
+* The first one, _libTnum-Tana_ifort_opt1_omp1_lapack1_int4.a_, contains only Tnum-Tana subroutines. Therefore, other libraries are needed.
+* The second one, _libTnumTanaFull_ifort_opt1_omp1_lapack1_int4.a_ or _libTnumTanaFull.a_, contains everything.
 
 
 ##  Compilation with fpm
