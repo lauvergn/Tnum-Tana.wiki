@@ -52,7 +52,7 @@ Therefore, the first read transformation must give Cartesian coordinates in a gi
 Without a Cartesian transformation, this frame is parallel to the Body-fixed frame (BF). In this case, the transformation (translation) from F to BF is done automatically. If one wants to use the Eckart conditions, a Cartesian transformation must be added.
 
 Then, several other transformations can be added between the first and the last one, and each transformation is used in TNUM with an input set ($`\mathbf{Q}_t`$) and an output set ($`\mathbf{Q}_{t-1}`$) of coordinates: $`\mathbf{Q}_{t-1}=Tr_t \cdot \mathbf{Q}_t`$ (see Scheme below). For most of the transformations, the inverse transformation is available: $`\mathbf{Q}_t=Tr_t^{-1} \cdot \mathbf{Q}_{t-1}`$.
-(CoordinateTransformation(https://github.com/lauvergn/Tnum-Tana/blob/main/DOC/figs/Tnum-Qtransfo.png))
+([CoordinateTransformation](https://github.com/lauvergn/Tnum-Tana/blob/main/DOC/figs/Tnum-Qtransfo.png))
 
 The last transformation enables to define the **active/inactive** coordinates. It is not really a transformation, but it defines the coordinates used in the dynamics.
 
@@ -74,3 +74,24 @@ The second coordinate is constrained to some value (rigid constraint, type=0) wh
 * The active coordinates are the first and the third coordinates and the order is (1,3,2), the constrained coordinate is added at the end.
 
 The coordinate transformation is selected through the namelist **Coord_transfo** with some parameters:
+
+<p align="center"> <i>Main keywords/parameters of <b>Coord_transfo</b></i> </p>
+
+| keywords | action | default |
+|----|----|---|
+| name_transfo | name of the transformation | no-default |
+| nat | number of atoms (for **zmat**, **bunch**, **bunch_poly** or **QTOX_ana**) with dummy atoms. It has to be greater or equal than 2. | 0 |
+| nb_vect | number of vector for polyspherical coordinates (for **bunch** or **bunch_poly**). It has to be greater or equal than 1. If nb_vect is not defined, nb_vect is set to $`nat-1`$ | 0 |
+| nb_X | number of dummy atoms (center of mass, Radau …). Used in the namelists, **bunch** (with **inTOout=f**) and **bunch_poly**. | 0 |
+| opt_transfo | option of some transformations. | 0 |
+| skip_transfo  |If T (.TRUE.) it enables to skip the transformation (checking purpose) | F |
+
+
+The following table gives the list of most available transformations:
+
+<p align="center"> <i>List of available coordinate transformations</i> </p>
+
+| name of the transformation | brief description | input data | remarks |
+|----|----|----|----|
+| **zmat** | Define the usual z-matrix transformation like in most of the quantum chemistry codes. Dummy atoms (without mass) can be used. You can mix spherical coordinates and Cartesian ones. | nat MUST be defined. Then, nat lines are read. | It must be one of the first transformation. |
+| **active** | Define the active, inactive (rigid, flexible) coordinates. | $`3Nat-6`$ integers are read as coordinate type: (i) 1: active coordinate (ii) 0: rigid (frozen) coordinate (KEO with constraints) (iii) 100: rigid coordinate but not defined as a constraint. (iii) 20: flexible coordinate (KEO with constraints) | It must be the last transformation. Be careful, possible conflict with flexible coordinates defined in the **flexible** transformation. |
